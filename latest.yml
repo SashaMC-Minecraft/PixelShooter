@@ -1,0 +1,119 @@
+# PixelShooter download index / 下载索引
+# This file is attached to every Release. It lists the download links of all
+# platforms for the latest version, plus the archive links of previous versions.
+# 本文件随每个 Release 附带：包含最新版本各平台下载链接，以及历史版本的下载链接。
+# URLs follow the pattern:
+#   https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/<tag>/<file>
+
+project: PixelShooter
+repo: https://github.com/SashaMC-Minecraft/PixelShooter
+latest: v2.2
+
+platforms:
+  windows:
+    label: Windows 10/11 (x64)
+    note: Unzip and run PixelShooter\\PixelShooter.exe / 解压后运行 exe
+  macos_apple_silicon:
+    label: macOS (Apple Silicon M-series)
+    note: Unzip and drag PixelShooter.app to Applications / 解压后拖入应用程序
+  macos_intel:
+    label: macOS (Intel)
+    note: temporarily unavailable / 因构建环境限制暂不提供
+  linux_deb:
+    label: Linux Debian/Ubuntu/Deepin (amd64)
+    note: sudo apt install ./<file>
+  linux_rpm:
+    label: Linux Fedora/RHEL/openSUSE (x86_64)
+    note: sudo dnf install ./<file>
+  universal_jar:
+    label: Any OS with Java 11+
+    note: java -jar <file>
+
+releases:
+  - tag: v2.2
+    name: PixelShooter v2.2 (Multiplayer / 多人联机版)
+    date: 2026-12-14
+    page: https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2
+    files:
+      windows:
+        file: PixelShooter-Windows-PatchEXE-v2.2.zip
+        size: 47879625
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2/PixelShooter-Windows-PatchEXE-v2.2.zip
+      macos_apple_silicon:
+        file: PixelShooter-macOS-AppleSilicon-v2.2.zip
+        size: 53811853
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2/PixelShooter-macOS-AppleSilicon-v2.2.zip
+      linux_deb:
+        file: pixelshooter_2.2_amd64.deb
+        size: 39404614
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2/pixelshooter_2.2_amd64.deb
+      linux_rpm:
+        file: pixelshooter-2.2-1.x86_64.rpm
+        size: 39487769
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2/pixelshooter-2.2-1.x86_64.rpm
+      universal_jar:
+        file: PixelShooter-universal-v2.2.jar
+        size: 49673
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2/PixelShooter-universal-v2.2.jar
+
+  - tag: v2.1
+    name: PixelShooter v2.1 (Title Screen / 标题界面版)
+    date: 2026-11-28
+    page: https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1
+    files:
+      windows:
+        file: PixelShooter-Windows-PatchEXE-v2.1.zip
+        size: 47861747
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.1/PixelShooter-Windows-PatchEXE-v2.1.zip
+      macos_apple_silicon:
+        file: PixelShooter-macOS-AppleSilicon-v2.1.zip
+        size: 53793971
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.1/PixelShooter-macOS-AppleSilicon-v2.1.zip
+      linux_deb:
+        file: pixelshooter_2.1_amd64.deb
+        size: 39390234
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.1/pixelshooter_2.1_amd64.deb
+      linux_rpm:
+        file: pixelshooter-2.1-1.x86_64.rpm
+        size: 39467470
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.1/pixelshooter-2.1-1.x86_64.rpm
+      universal_jar:
+        file: PixelShooter-universal.jar
+        size: 31685
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.1/PixelShooter-universal.jar
+
+  - tag: v2.0
+    name: PixelShooter v2.0 (Gameplay Update / 玩法丰富版)
+    date: 2026-11-22
+    page: https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0
+    files:
+      windows:
+        file: PixelShooter-Windows-PatchEXE.zip
+        size: 46993345
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.0/PixelShooter-Windows-PatchEXE.zip
+      macos_apple_silicon:
+        file: PixelShooter-macOS-AppleSilicon-v2.0.zip
+        size: 53771961
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.0/PixelShooter-macOS-AppleSilicon-v2.0.zip
+      linux_deb:
+        file: pixelshooter_2.0_amd64.deb
+        size: 39373292
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.0/pixelshooter_2.0_amd64.deb
+      linux_rpm:
+        file: pixelshooter-2.0-1.x86_64.rpm
+        size: 39439881
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.0/pixelshooter-2.0-1.x86_64.rpm
+      universal_jar:
+        file: PixelShooter-universal.jar
+        size: 17573
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.0/PixelShooter-universal.jar
+
+  - tag: v1.0
+    name: PixelShooter v1.0 (First Release / 首个版本)
+    date: 2026-11-22
+    page: https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0
+    files:
+      universal_jar:
+        file: PixelShooter.jar
+        size: 11028
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v1.0/PixelShooter.jar

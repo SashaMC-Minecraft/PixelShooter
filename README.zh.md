@@ -1,3 +1,7 @@
+**语言 / Language:** [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md)
+
+**版本 / Releases:** [最新](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [📥 下载中心](downloads.htm)
+
 ![PixelShooterIcon](icon.png)
 # PixelShooter
 
