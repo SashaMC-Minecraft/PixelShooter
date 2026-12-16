@@ -23,7 +23,10 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.function.DoubleUnaryOperator;
 
 /**
- * 像素射击游戏 v2.2（单文件、零依赖、JDK 8+ 即可运行）
+ * 像素射击游戏 v2.2.1（单文件、零依赖、JDK 8+ 即可运行）
+ *
+ * v2.2.1 修复：
+ *   - 单人游戏存档页「返回」按钮点击无效（命中区域与绘制位置不一致）
  *
  * v2.2 新增：
  *   - 局域网 TCP 多人联机：建房 / IP 直连加入，最多 4 人
@@ -48,7 +51,7 @@ import java.util.function.DoubleUnaryOperator;
 public class PixelShooter extends JPanel implements ActionListener, KeyListener {
 
     static final int W = 200, H = 150, SCALE = 4;
-    static final String VERSION = "v2.2";
+    static final String VERSION = "v2.2.1";
 
     private final BufferedImage canvas = new BufferedImage(W, H, BufferedImage.TYPE_INT_RGB);
     private static final Random rnd = new Random();
@@ -866,7 +869,7 @@ public class PixelShooter extends JPanel implements ActionListener, KeyListener 
                 if (upBtnRect().contains(x, y)) { scrollSaves(-1); return; }
                 if (dnBtnRect().contains(x, y)) { scrollSaves(1); return; }
                 if (newBtnRect().contains(x, y)) { newSave(); return; }
-                if (backRect().contains(x, y)) state = State.TITLE;
+                if (backBtn2Rect().contains(x, y)) state = State.TITLE;
                 break;
             }
             case OPTIONS: {
@@ -960,8 +963,6 @@ public class PixelShooter extends JPanel implements ActionListener, KeyListener 
         saveScroll = clamp(saveScroll + d, 0, maxScroll);
         if (!saves.isEmpty()) saveSel = clamp(saveSel, saveScroll, Math.min(saveScroll + SAVE_ROWS - 1, saves.size() - 1));
     }
-
-    private Rectangle backRect() { return new Rectangle(W / 2 - 24, 100, 48, 13); }
 
     private Rectangle[] optRowRects() {
         Rectangle[] rs = new Rectangle[4];
