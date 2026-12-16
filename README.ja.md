@@ -1,6 +1,6 @@
 **言語 / Language:** [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md)
 
-**リリース:** [最新](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [📥 ダウンロードセンター](downloads.htm)
+**リリース:** [最新](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [⚡ ワンクリックインストール](#one-click-setup)
 
 ![PixelShooterIcon](icon.png)
 # PixelShooter
@@ -33,6 +33,21 @@
 | P または ESC | 一時停止 / 再開 |
 | R | リスタート（プレイ中・停止中・ゲームオーバー後いつでも） |
 | M | 効果音 ON / OFF |
+
+<a id="one-click-setup"></a>
+
+## ⚡ ワンクリックインストール（Setup プログラム）
+
+プラットフォームやファイル選びはお任せください。お使いの OS に合わせたコマンドを実行すると、**システムを自動判定し、latest.yml 索引から最新版をダウンロードしてインストールします**：
+
+| システム | コマンド |
+| --- | --- |
+| Windows 10/11 | [setup.bat](https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.bat) をダウンロードしてダブルクリック、または PowerShell で `iwr https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.bat -OutFile setup.bat; .\setup.bat` |
+| Linux / macOS | `curl -fsSL https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.sh \| bash` |
+
+スクリプトはリポジトリ直下の [latest.yml](latest.yml) をダウンロード索引として読み込みます。ネイティブパッケージがない環境（Intel Mac など）では自動的に共通 JAR にフォールバックします。
+
+手動ダウンロードは次のセクションを参照してください。
 
 ## ダウンロードとインストール
 

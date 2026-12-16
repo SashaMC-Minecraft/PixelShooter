@@ -1,6 +1,6 @@
 **语言 / Language:** [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md)
 
-**版本 / Releases:** [最新](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [📥 下载中心](downloads.htm)
+**版本 / Releases:** [最新](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [⚡ 一键安装](#one-click-setup)
 
 ![PixelShooterIcon](icon.png)
 # PixelShooter
@@ -33,6 +33,21 @@
 | P 或 ESC | 暂停 / 恢复 |
 | R | 重新开始（对局中、暂停中、结束后随时可用） |
 | M | 音效开关 |
+
+<a id="one-click-setup"></a>
+
+## ⚡ 一键安装（Setup 程序）
+
+不想自己挑平台、挑文件？运行下面对应系统的命令，脚本会**自动识别系统、从 latest.yml 索引找到最新版并安装**：
+
+| 系统 | 命令 |
+| --- | --- |
+| Windows 10/11 | 下载 [setup.bat](https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.bat) 后双击运行 |
+| Linux / macOS | `curl -fsSL https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.sh \| bash` |
+
+安装脚本会读取仓库根目录的 [latest.yml](latest.yml) 下载索引；若你的系统没有原生安装包（如 Intel Mac），会自动回退到通用 JAR。
+
+手动下载方式见下一节。
 
 ## 下载与安装
 

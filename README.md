@@ -1,6 +1,6 @@
 **Language:** [简体中文](README.zh.md) · [English](README.md) · [日本語](README.ja.md)
 
-**Releases:** [Latest](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [📥 Download Center](downloads.htm)
+**Releases:** [Latest](https://github.com/SashaMC-Minecraft/PixelShooter/releases/latest) · [v2.2](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2) · [v2.1](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.1) · [v2.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.0) · [v1.0](https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v1.0) · [⚡ One-click Setup](#one-click-setup)
 
 ![PixelShooterIcon](icon.png)
 # PixelShooter
@@ -33,6 +33,21 @@ You pilot a small spaceship and fend off waves of enemy aircraft pouring in from
 | P or ESC | Pause / resume |
 | R | Restart (available anytime: in-game, paused, or after game over) |
 | M | Toggle sound |
+
+<a id="one-click-setup"></a>
+
+## ⚡ One-click Setup
+
+Don't want to pick a platform and file yourself? Run the command for your OS — the script **detects your system, reads the latest.yml index and installs the newest build automatically**:
+
+| System | Command |
+| --- | --- |
+| Windows 10/11 | Download [setup.bat](https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.bat) and double-click it, or in PowerShell: `iwr https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.bat -OutFile setup.bat; .\setup.bat` |
+| Linux / macOS | `curl -fsSL https://raw.githubusercontent.com/SashaMC-Minecraft/PixelShooter/main/setup.sh \| bash` |
+
+The scripts read [latest.yml](latest.yml) in the repo root as the download index; if your system has no native package (e.g. Intel Mac), they automatically fall back to the universal JAR.
+
+Manual downloads are described in the next section.
 
 ## Download & Install
 
