@@ -7,7 +7,7 @@
 
 project: PixelShooter
 repo: https://github.com/SashaMC-Minecraft/PixelShooter
-latest: v2.2
+latest: v2.2.1
 
 platforms:
   windows:
@@ -30,6 +30,32 @@ platforms:
     note: java -jar <file>
 
 releases:
+  - tag: v2.2.1
+    name: PixelShooter v2.2.1 (Bugfix / 修复版)
+    date: 2026-12-16
+    page: https://github.com/SashaMC-Minecraft/PixelShooter/releases/tag/v2.2.1
+    files:
+      windows:
+        file: PixelShooter-Windows-PatchEXE-v2.2.1.zip
+        size: 47879592
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2.1/PixelShooter-Windows-PatchEXE-v2.2.1.zip
+      macos_apple_silicon:
+        file: PixelShooter-macOS-AppleSilicon-v2.2.1.zip
+        size: 53811832
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2.1/PixelShooter-macOS-AppleSilicon-v2.2.1.zip
+      linux_deb:
+        file: pixelshooter_2.2.1_amd64.deb
+        size: 39404774
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2.1/pixelshooter_2.2.1_amd64.deb
+      linux_rpm:
+        file: pixelshooter-2.2.1-1.x86_64.rpm
+        size: 39487197
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2.1/pixelshooter-2.2.1-1.x86_64.rpm
+      universal_jar:
+        file: PixelShooter-universal-v2.2.1.jar
+        size: 49639
+        url: https://github.com/SashaMC-Minecraft/PixelShooter/releases/download/v2.2.1/PixelShooter-universal-v2.2.1.jar
+
   - tag: v2.2
     name: PixelShooter v2.2 (Multiplayer / 多人联机版)
     date: 2026-12-14
