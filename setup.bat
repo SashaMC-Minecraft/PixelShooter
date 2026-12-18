@@ -56,6 +56,10 @@ if not exist "%EXE%" (echo [x] PixelShooter.exe not found in package & goto :fai
 rem ---- desktop shortcut ----
 powershell -NoProfile -Command "$ws=New-Object -ComObject WScript.Shell; $s=$ws.CreateShortcut([Environment]::GetFolderPath('Desktop')+'\PixelShooter.lnk'); $s.TargetPath='%EXE%'; $s.WorkingDirectory=(Split-Path '%EXE%'); $s.Save()" 2>nul
 
+rem ---- fetch uninstaller into install folder ----
+echo [..] downloading uninstaller ...
+curl -fsSL "https://raw.githubusercontent.com/%REPO%/main/uninstall.bat" -o "%DEST%\uninstall.bat" && (echo [ok] saved to %DEST%\uninstall.bat) || (echo [..] uninstaller download failed, not fatal - get it later from the repo)
+
 del /q "%TMPD%\latest.yml" "%TMPD%\%FILE%" 2>nul
 rmdir /q "%TMPD%" 2>nul
 

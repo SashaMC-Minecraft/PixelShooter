@@ -148,4 +148,15 @@ case "$KEY" in
     ;;
 esac
 
+# ---- fetch uninstaller -------------------------------------------------
+UNDIR="$HOME/.local/share/pixelshooter"
+mkdir -p "$UNDIR" 2>/dev/null
+info "下载卸载程序 fetching uninstaller ..."
+if http_get "https://raw.githubusercontent.com/$REPO/main/uninstall.sh" "$UNDIR/uninstall.sh" >/dev/null 2>&1; then
+  chmod +x "$UNDIR/uninstall.sh"
+  ok "卸载程序已保存 / uninstaller: bash \"$UNDIR/uninstall.sh\""
+else
+  info "卸载程序下载失败（不影响安装）/ could not fetch uninstaller (not fatal)"
+fi
+
 printf '%b\n\n  enjoy! 祝游戏愉快 · 已安装 version %s (%s)%b\n' "$GREEN" "${WANT#v}" "$LATEST" "$NC"
